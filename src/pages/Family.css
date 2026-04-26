@@ -1,0 +1,47 @@
+.add-form { margin-bottom: 1.5rem; }
+
+.family-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.member-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+  text-align: center;
+}
+.member-card:hover { border-color: var(--accent); }
+
+.member-avatar { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.member-name { font-weight: 700; font-size: 1.1rem; }
+.member-relation {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  margin-bottom: 0.75rem;
+}
+
+.blood-badge {
+  display: inline-block;
+  background: rgba(239,68,68,0.1);
+  color: #fca5a5;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.member-section { margin-bottom: 0.75rem; text-align: left; }
+.section-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.3rem; }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.tag { padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.75rem; }
+.tag-red { background: rgba(239,68,68,0.1); color: #fca5a5; }
+.tag-blue { background: rgba(0,212,255,0.1); color: var(--accent); }
+
+.member-dob { font-size: 0.8rem; color: var(--text-muted); }

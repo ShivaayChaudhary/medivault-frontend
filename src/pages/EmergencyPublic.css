@@ -1,0 +1,52 @@
+.ep-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0f1e;
+  padding: 1rem;
+}
+
+.ep-card {
+  background: #111827;
+  border: 2px solid #ef4444;
+  border-radius: 24px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+}
+
+.ep-header { text-align: center; margin-bottom: 1.5rem; }
+.ep-logo { color: #00d4ff; font-weight: 700; margin-bottom: 0.5rem; }
+.ep-emergency { color: #ef4444; font-weight: 700; font-size: 0.9rem; letter-spacing: 1px; }
+
+.ep-name { font-size: 1.6rem; font-weight: 700; color: #e2e8f0; text-align: center; margin-bottom: 1.5rem; }
+
+.ep-grid { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+
+.ep-item {
+  background: #1a2236;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #1e2d45;
+}
+.ep-blood { border-color: rgba(239,68,68,0.4); }
+
+.ep-label { font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.4rem; }
+.ep-value { color: #e2e8f0; font-weight: 500; }
+.ep-blood .ep-value { color: #ef4444; font-size: 1.5rem; font-weight: 800; }
+
+.ep-call {
+  display: block;
+  margin-top: 0.4rem;
+  background: #10b981;
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
+}
+
+.ep-footer { text-align: center; font-size: 0.75rem; color: #64748b; }
+.ep-loader, .ep-error { display: flex; align-items: center; justify-content: center; height: 100vh; color: #e2e8f0; background: #0a0f1e; }
