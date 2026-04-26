@@ -12,7 +12,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'medivault-backend-production-7684.up.railway.app'
+  baseURL: 'https://medivault-backend-production-7684.up.railway.app/api'
 });
 
 API.interceptors.request.use(config => {
